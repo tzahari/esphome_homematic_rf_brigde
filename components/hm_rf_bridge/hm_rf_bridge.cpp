@@ -1,6 +1,9 @@
 #include "hm_rf_bridge.h"
 #include "esphome/core/log.h"
 #include "esphome/core/application.h"
+#if __has_include("esphome/core/alloc_helpers.h")
+#include "esphome/core/alloc_helpers.h"  // str_sprintf lives here since ESPHome 2026.5
+#endif
 
 #ifdef USE_ESP32
 #include "radiomoduledetector.h"
